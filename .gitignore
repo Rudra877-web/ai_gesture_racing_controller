@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+logs/*.log
+logs/*.log.*
+.DS_Store
+*.spec
+build/
+dist/
+config/user_config.json
+assets/models/*.task

@@ -1,0 +1,20 @@
+# AI Gesture Racing Controller - Dependencies
+#
+# NOTE: MediaPipe removed the legacy `mp.solutions` API. Versions >= 0.10.30
+# (required for Python 3.13 support) only expose the Tasks API
+# (`mediapipe.tasks.python.vision`), which is what hand_tracker.py now uses.
+# Do not downgrade mediapipe below 0.10.30 on Python 3.13 - no wheel exists
+# for that combination.
+opencv-python>=4.9.0
+mediapipe>=0.10.30
+numpy>=1.26.0
+pydirectinput>=1.0.4 ; platform_system == "Windows"
+# pynput is the primary backend for BrowserController - it holds keys more
+# reliably in browser/canvas games (e.g. Slow Roads in Chrome) than
+# PyAutoGUI's keyDown/keyUp. PyAutoGUI is kept as an automatic fallback if
+# pynput cannot be imported, and is still used for other utility input.
+pynput>=1.7.6
+pyautogui>=0.9.54
+PyQt6>=6.6.0
+Pillow>=10.2.0
+pygame>=2.5.2

@@ -1,0 +1,21 @@
+{
+  "name": "Racing",
+  "description": "Balanced profile tuned for realistic driving games such as Slow Roads and Drift Hunters.",
+  "steering": {
+    "sensitivity": 0.9,
+    "dead_zone_degrees": 8,
+    "max_angle_degrees": 45,
+    "smoothing_factor": 0.4,
+    "steering_assist": true,
+    "analog_mode": true
+  },
+  "gesture_mapping": {
+    "thumb_up": "nitro",
+    "closed_fist": "brake",
+    "victory": "horn",
+    "pinch": "pause",
+    "open_palm": "neutral",
+    "ok_sign": "handbrake",
+    "rock_gesture": "menu"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Arcade",
+  "description": "Fast, twitchy response tuned for arcade games such as Smash Karts and PolyTrack.",
+  "steering": {
+    "sensitivity": 1.4,
+    "dead_zone_degrees": 4,
+    "max_angle_degrees": 40,
+    "smoothing_factor": 0.2,
+    "steering_assist": false,
+    "analog_mode": true
+  },
+  "gesture_mapping": {
+    "thumb_up": "nitro",
+    "closed_fist": "brake",
+    "victory": "horn",
+    "pinch": "pause",
+    "open_palm": "neutral",
+    "ok_sign": "handbrake",
+    "rock_gesture": "menu"
+  }
+}

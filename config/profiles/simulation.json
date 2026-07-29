@@ -1,0 +1,21 @@
+{
+  "name": "Simulation",
+  "description": "Smooth, heavily assisted steering for simulation-style titles and stunt driving.",
+  "steering": {
+    "sensitivity": 0.7,
+    "dead_zone_degrees": 10,
+    "max_angle_degrees": 50,
+    "smoothing_factor": 0.55,
+    "steering_assist": true,
+    "analog_mode": true
+  },
+  "gesture_mapping": {
+    "thumb_up": "nitro",
+    "closed_fist": "brake",
+    "victory": "horn",
+    "pinch": "pause",
+    "open_palm": "neutral",
+    "ok_sign": "handbrake",
+    "rock_gesture": "menu"
+  }
+}
